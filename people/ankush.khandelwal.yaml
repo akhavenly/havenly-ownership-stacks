@@ -1,0 +1,41 @@
+ankush.khandelwal:
+  name: Ankush Khandelwal
+  role: >
+    AI Engineer at Havenly. Owns the LLM wrapper service — the AI infrastructure
+    layer serving all Havenly AI products. Go-to for anything involving LLM
+    pipelines, agentic systems, model routing, and production AI observability.
+
+  contact:
+    slack: U0XXXXXXXXX
+    email: ankush.khandelwal@havenly.com
+    tz: America/Denver
+    github: akhavenly
+
+  expertise:
+    - LLM pipeline architecture
+    - agentic coding systems
+    - Gemini / Vertex AI
+    - production AI observability
+    - image generation pipelines
+    - interior design AI
+
+  owns:
+    - id: llm-wrapper-service
+      description: >
+        Owns the LLM wrapper — the AI infrastructure layer that all Havenly
+        products call for design generation, product search, and chat. Decision
+        authority on model routing, provider failover, and observability.
+      working_on:
+        - How to make multi-agent chat sessions resumable across Claude timeouts
+        - Whether per-turn cost tracking should gate model quality or just alert
+        - How to structure evals so regressions are caught before prod, not after
+
+    - id: agentic-development-workflow
+      description: >
+        Owns how AI agents are used to write and ship Havenly engineering work —
+        the skills, worktree patterns, memory systems, and review loops that make
+        agentic coding reliable at the team level.
+      working_on:
+        - How to build ownership stacks that let agents find the right person
+        - Whether per-person memory systems can replace tribal knowledge at scale
+        - How to make the ticket-to-done pipeline recover gracefully from mid-task failures

@@ -1,0 +1,35 @@
+# template.yaml — canonical schema for people files
+# Copy this to people/<firstname.lastname>.yaml to start your file.
+# All fields except name/role/contact start empty — populated through interactions.
+
+your.name:                              # key = local part of email (before @)
+  name: Your Name
+  role: >
+    One to three sentences: your title, what you're accountable for,
+    and the single most useful thing to know when routing work to you.
+
+  contact:
+    slack: UXXXXXXXXX                   # Slack member ID (not handle — IDs don't change)
+    email: your.name@havenly.com       # full email stored inside the file
+    tz: America/Denver                  # IANA timezone
+    github: your-github-handle          # used to add you to CODEOWNERS
+
+  # Keywords — what you know. Optimized for routing: "who knows about X?"
+  # Added by agents after interactions; approved by you.
+  expertise: []
+
+  # Accountability areas — what you own. Each entry has:
+  #   id:          slug, unique across the file
+  #   description: what it means to own this area (company frame — why you matter here)
+  #   working_on:  open problems you're actively solving (YOUR frame — questions you're working through)
+  owns: []
+
+  # Example of a populated owns entry:
+  # owns:
+  #   - id: training-data-quality
+  #     description: >
+  #       Owns the quality bar for AI training data in design contexts —
+  #       what signal is trustworthy and how to capture it from human experts.
+  #     working_on:
+  #       - How to prevent annotator priming at scale
+  #       - Whether 6 dimensions covers the full style signal space

@@ -1,0 +1,6 @@
+# CODEOWNERS
+# Each person is the sole approver of their own file.
+# Add yourself here when your people/ file is created.
+# Format: people/<firstname.lastname>.yaml   @your-github-handle
+
+people/ankush.khandelwal.yaml   @akhavenly
