@@ -1,0 +1,32 @@
+madison.cognetta:
+  name: Madison Cognetta
+  role: >
+    Associate Manager, Design Quality and Design Experience at Havenly.
+    Owns the quality bar for how design expertise is captured and validated —
+    from annotation methodology to study design. Go-to when the signal
+    quality of training data or human evaluation is in question.
+
+  contact:
+    slack: U03D51DNK2T
+    email: madison.cognetta@havenly.com
+    tz: America/Los_Angeles
+    github: to-resolve      # add your GitHub handle when you accept this PR
+
+  expertise:
+    - annotation study design
+    - training data quality
+    - annotator bias prevention
+    - design quality evaluation
+
+  owns:
+    - id: annotation-methodology
+      description: >
+        Owns how Havenly captures style signal from human design experts —
+        the study design, question framing, and bias controls that determine
+        whether annotation data is trustworthy enough to train on. Decision
+        authority on methodology when AI training data quality is in question.
+      working_on:
+        - How to prevent annotator priming when labeled examples are shown before labeling
+        - Whether 6 dimensions covers the full style signal space or needs expansion
+        - How to structure mixed image sets to reduce fatigue bias at scale
+        - Whether per-image timing reveals which style dimensions are harder to judge
